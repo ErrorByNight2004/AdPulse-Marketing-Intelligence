@@ -195,8 +195,6 @@ AdPulse/
     └── AdPulse_Project_Documentation.docx
 ```
 
-*This is the intended structure. Adjust it to match the actual files and folders in your repository.*
-
 ## 13. Running the Project
 
 ### Prerequisites
